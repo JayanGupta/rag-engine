@@ -1,0 +1,278 @@
+{
+  "original": {
+    "commit": "d54cb9c91bd3c05e40bb6487435852e3f7b44bd7",
+    "mode": "lexical",
+    "unit": "cl100k_base",
+    "build_seconds": 0.081,
+    "summary": {
+      "baseline": {
+        "hits_at_5": 14,
+        "mrr_at_5": 0.672
+      },
+      "engine": {
+        "hits_at_5": 15,
+        "mrr_at_5": 0.933
+      }
+    },
+    "rows": [
+      {
+        "query": "Where does split_text_into_chunks handle overlap?",
+        "target": "chunking.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 210.57,
+        "units": 1227
+      },
+      {
+        "query": "How is a document split into smaller pieces?",
+        "target": "chunking.py",
+        "baseline": 4,
+        "engine": 1,
+        "ms": 20.64,
+        "units": 1475
+      },
+      {
+        "query": "Okapi term frequencies",
+        "target": "bm25_search.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 9.42,
+        "units": 558
+      },
+      {
+        "query": "Where are sparse keyword scores calculated?",
+        "target": "bm25_search.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 20.37,
+        "units": 1501
+      },
+      {
+        "query": "reciprocal_rank_fusion",
+        "target": "hybrid_search.py",
+        "baseline": 2,
+        "engine": 1,
+        "ms": 20.89,
+        "units": 1814
+      },
+      {
+        "query": "merge dense and sparse rankings",
+        "target": "hybrid_search.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 24.68,
+        "units": 1723
+      },
+      {
+        "query": "cosine similarity",
+        "target": "embeddings.py",
+        "baseline": 2,
+        "engine": 2,
+        "ms": 21.71,
+        "units": 1040
+      },
+      {
+        "query": "fallback hash embedding dimension",
+        "target": "embeddings.py",
+        "baseline": 1,
+        "engine": 2,
+        "ms": 25.02,
+        "units": 1564
+      },
+      {
+        "query": "store and clear vectors",
+        "target": "vector_store.py",
+        "baseline": 2,
+        "engine": 1,
+        "ms": 24.58,
+        "units": 1501
+      },
+      {
+        "query": "load_pdf_file",
+        "target": "documents.py",
+        "baseline": 3,
+        "engine": 1,
+        "ms": 21.68,
+        "units": 1595
+      },
+      {
+        "query": "serialize documents to JSONL",
+        "target": "documents.py",
+        "baseline": 0,
+        "engine": 1,
+        "ms": 25.42,
+        "units": 1519
+      },
+      {
+        "query": "extractive fallback answer",
+        "target": "generator.py",
+        "baseline": 2,
+        "engine": 1,
+        "ms": 26.39,
+        "units": 1593
+      },
+      {
+        "query": "format context citations",
+        "target": "generator.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 21.57,
+        "units": 1667
+      },
+      {
+        "query": "evaluate_faithfulness",
+        "target": "eval.py",
+        "baseline": 2,
+        "engine": 1,
+        "ms": 18.85,
+        "units": 1423
+      },
+      {
+        "query": "orchestrate retrieval and answer generation",
+        "target": "pipeline.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 20.24,
+        "units": 1640
+      }
+    ]
+  },
+  "click": {
+    "commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "mode": "lexical",
+    "unit": "cl100k_base",
+    "build_seconds": 0.187,
+    "summary": {
+      "baseline": {
+        "hits_at_5": 15,
+        "mrr_at_5": 0.761
+      },
+      "engine": {
+        "hits_at_5": 15,
+        "mrr_at_5": 0.967
+      }
+    },
+    "rows": [
+      {
+        "query": "ask for confirmation in terminal",
+        "target": "termui.py",
+        "baseline": 3,
+        "engine": 1,
+        "ms": 20.13,
+        "units": 1731
+      },
+      {
+        "query": "echo_via_pager",
+        "target": "termui.py",
+        "baseline": 2,
+        "engine": 1,
+        "ms": 20.98,
+        "units": 1840
+      },
+      {
+        "query": "format_filename",
+        "target": "utils.py",
+        "baseline": 4,
+        "engine": 1,
+        "ms": 23.33,
+        "units": 1674
+      },
+      {
+        "query": "open file atomic writes",
+        "target": "utils.py",
+        "baseline": 1,
+        "engine": 2,
+        "ms": 20.79,
+        "units": 2316
+      },
+      {
+        "query": "make_pass_decorator",
+        "target": "decorators.py",
+        "baseline": 2,
+        "engine": 1,
+        "ms": 23.66,
+        "units": 1978
+      },
+      {
+        "query": "confirmation_option",
+        "target": "decorators.py",
+        "baseline": 2,
+        "engine": 1,
+        "ms": 20.99,
+        "units": 1705
+      },
+      {
+        "query": "invoke subcommand group",
+        "target": "core.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 19.67,
+        "units": 2171
+      },
+      {
+        "query": "parameter value from environment",
+        "target": "core.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 26.35,
+        "units": 2166
+      },
+      {
+        "query": "CliRunner isolated_filesystem",
+        "target": "testing.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 20.73,
+        "units": 2112
+      },
+      {
+        "query": "BadParameter format_message",
+        "target": "exceptions.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 18.77,
+        "units": 1743
+      },
+      {
+        "query": "IntRange clamp",
+        "target": "types.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 18.06,
+        "units": 1729
+      },
+      {
+        "query": "path exists readable writable",
+        "target": "types.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 18.68,
+        "units": 1628
+      },
+      {
+        "query": "bash completion script",
+        "target": "shell_completion.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 19.85,
+        "units": 1979
+      },
+      {
+        "query": "wrap_text preserve paragraphs",
+        "target": "formatting.py",
+        "baseline": 1,
+        "engine": 1,
+        "ms": 21.14,
+        "units": 1943
+      },
+      {
+        "query": "get_current_context",
+        "target": "globals.py",
+        "baseline": 3,
+        "engine": 1,
+        "ms": 21.09,
+        "units": 877
+      }
+    ]
+  }
+}

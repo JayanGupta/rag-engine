@@ -184,3 +184,9 @@ data/raw/clinicaltrials/
 *.lz
 *.lzma
 *.iso
+
+.test-cache/
+site/
+.codex/
+*.rag-backup
+*.rag-new
