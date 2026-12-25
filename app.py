@@ -1,4 +1,4 @@
-"""RAG-Engine: Interactive Streamlit Showcase.
+"""rag-engine: Interactive Streamlit Showcase.
 
 Demonstrates how a Retrieval-Augmented Generation (RAG) system works step-by-step:
 1. Ingestion & Document Chunking
@@ -20,7 +20,7 @@ from config.settings import get_settings
 from rag_engine.pipeline import RAGPipeline
 
 st.set_page_config(
-    page_title="RAG Engine Showcase",
+    page_title="rag-engine Showcase",
     page_icon="🧠",
     layout="wide",
 )
@@ -39,7 +39,7 @@ def main():
     pipeline = get_pipeline()
 
     # Sidebar Navigation & System Status
-    st.sidebar.title("🧠 RAG Engine")
+    st.sidebar.title("🧠 rag-engine")
     st.sidebar.caption("Domain-Agnostic Retrieval-Augmented Generation")
 
     stats = pipeline.get_stats()
@@ -87,7 +87,7 @@ def render_ask_page(pipeline, settings):
         placeholder="e.g. How does quantum superposition enable qubits to solve complex problems?",
     )
 
-    if st.button("Ask RAG Engine", type="primary") or query:
+    if st.button("Ask rag-engine", type="primary") or query:
         if not query.strip():
             st.warning("Please enter a question.")
             return

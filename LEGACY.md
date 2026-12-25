@@ -1,44 +1,6 @@
-<div align="center">
+# rag-engine · Optional Streamlit demo
 
-<!-- Animated Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00d9ff&height=220&section=header&text=RAG%20Engine&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Production-Grade%20Hybrid%20Retrieval-Augmented%20Generation%20System&descSize=18&descAlignY=55&descColor=58a6ff" width="100%"/>
-
-<br/>
-
-<!-- Badges Row 1: Repository Status -->
-![GitHub last commit](https://img.shields.io/github/last-commit/JayanGupta/RAG-Engine?style=for-the-badge&color=00d9ff&labelColor=0d1117)
-![GitHub repo size](https://img.shields.io/github/repo-size/JayanGupta/RAG-Engine?style=for-the-badge&color=7c3aed&labelColor=0d1117)
-![GitHub stars](https://img.shields.io/github/stars/JayanGupta/RAG-Engine?style=for-the-badge&color=fbbf24&labelColor=0d1117)
-![GitHub forks](https://img.shields.io/github/forks/JayanGupta/RAG-Engine?style=for-the-badge&color=34d399&labelColor=0d1117)
-
-<br/>
-
-<!-- Badges Row 2: Core Data Technologies -->
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![BM25](https://img.shields.io/badge/Search-Okapi_BM25-00D9FF?style=for-the-badge&logo=speedtest&logoColor=white)
-![RRF](https://img.shields.io/badge/Ranking-RRF_Fusion-7c3aed?style=for-the-badge&logo=apache&logoColor=white)
-
-<br/>
-
-<!-- Badges Row 3: Developer & Quality Tooling -->
-![Pytest](https://img.shields.io/badge/Pytest-Passed-22c55e?style=for-the-badge&logo=pytest&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-<br/><br/>
-
-<!-- Profile Views Counter -->
-![Profile Views](https://komarev.com/ghpvc/?username=JayanGupta&label=Repository+Views&color=00d9ff&style=for-the-badge)
-
-</div>
-
----
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+This legacy demo can use an external generation API if configured. Provider charges may apply.
 
 ## About This Repository
 
@@ -126,8 +88,8 @@ If an `OPENAI_API_KEY` is provided, the engine utilizes GPT models to synthesize
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/JayanGupta/RAG-Engine.git
-cd RAG-Engine
+git clone https://github.com/JayanGupta/rag-engine.git
+cd rag-engine
 ```
 
 ### 2. Create Environment & Install Dependencies
@@ -206,7 +168,7 @@ python run_tests.py
 ## Repository File Structure
 
 ```
-RAG-Engine/
+rag-engine/
 |-- app.py                                 # Streamlit visual interactive application
 |-- pyproject.toml                         # Project metadata and tool configurations
 |-- requirements.txt                       # Python dependencies
@@ -225,7 +187,7 @@ RAG-Engine/
 |-- experiment/                            # Research & educational scratchpads
 |   `-- rag_pipeline.ipynb                 # Interactive Jupyter step-by-step notebook
 |
-|-- src/rag_engine/                        # Core Modular RAG Engine
+|-- src/rag_engine/                        # Core Modular rag-engine
 |   |-- chunking.py                        # Overlapping sliding window text splitter
 |   |-- documents.py                       # Document abstractions & serializers
 |   |-- embeddings.py                      # Dense vector embedding adapters
@@ -252,7 +214,7 @@ RAG-Engine/
 
 Contributions, bug fixes, and suggestions are welcome:
 
-1. Fork the Project (`https://github.com/JayanGupta/RAG-Engine/fork`)
+1. Fork the Project (`https://github.com/JayanGupta/rag-engine/fork`)
 2. Create your Feature Branch (`git checkout -b feature/AdvancedReranker`)
 3. Commit your Changes (`git commit -m "feat: add cross-encoder reranker support"`)
 4. Push to the Branch (`git push origin feature/AdvancedReranker`)
@@ -261,32 +223,3 @@ Contributions, bug fixes, and suggestions are welcome:
 ---
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## Show Your Support
-
-Give a star if this repository helped your understanding of Retrieval-Augmented Generation!
-
-<div align="center">
-
-[![Star History Chart](https://api.star-history.com/svg?repos=JayanGupta/RAG-Engine&type=Date&theme=dark)](https://star-history.com/#JayanGupta/RAG-Engine&Date)
-
-</div>
-
----
-
-<div align="center">
-
-<!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00d9ff&height=120&section=footer" width="100%"/>
-
-<br/>
-
-<b>Engineered for AI Innovation by <a href="https://github.com/JayanGupta">Jayan Gupta</a></b>
-
-<br/><br/>
-
-<img src="https://forthebadge.com/images/badges/built-with-love.svg" />
-<img src="https://forthebadge.com/images/badges/made-with-python.svg" />
-<img src="https://forthebadge.com/images/badges/open-source.svg" />
-
-</div>

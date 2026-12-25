@@ -1,4 +1,4 @@
-"""Text chunking strategies for the RAG engine.
+"""Text chunking strategies for the rag-engine.
 
 Splitting text into smaller chunks is essential in RAG because:
 1. Embedding models have context length limits (typically 256-512 tokens).

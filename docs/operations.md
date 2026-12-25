@@ -7,7 +7,7 @@ Use trusted directories only. Review files before attaching them. Local storage 
 - Index data is plaintext under ~/.rag-engine by default. Set RAG_ENGINE_HOME to a private directory outside indexed roots. Restrict access using OS permissions. Backups and deleted SQLite pages may retain text.
 - Empty results can mean a small budget, stale data or an incomplete scan. Inspect index_status, increase the budget and check ignored files. If SQLite lacks FTS5, use a Python build supporting it.
 - To rebuild a damaged cache, stop attached clients, rename the affected workspace cache directory as a backup, run index again and reattach approved folders. Do not delete source files.
-- For rollback remove only the rag-engine entry in .codex/config.toml, or compare with .toml.rag-backup. For Claude run `claude mcp remove --scope local rag-engine` in the project. Uninstall via `python -m pip uninstall jayan-gupta-rag-engine`. Cached data remains until separately removed.
+- For rollback remove only the rag-engine entry in .codex/config.toml, or compare with .toml.rag-backup. For Claude run `claude mcp remove --scope local rag-engine` in the project. Uninstall via `python -m pip uninstall rag-engine`. Cached data remains until separately removed.
 
 ## Maintainer release checklist
 

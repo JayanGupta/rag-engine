@@ -1,6 +1,6 @@
 site_name: rag-engine
 site_description: Local evidence for coding agents
-repo_url: https://github.com/JayanGupta/RAG-Engine
+repo_url: https://github.com/JayanGupta/rag-engine
 theme:
   name: mkdocs
   color_mode: dark

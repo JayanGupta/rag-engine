@@ -1,4 +1,4 @@
-"""Document representations and file loaders for the RAG engine.
+"""Document representations and file loaders for the rag-engine.
 
 Zero external complexity: clean, readable objects representing documents.
 """

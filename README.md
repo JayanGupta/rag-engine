@@ -7,7 +7,7 @@ Local retrieval for Codex and Claude Code. No generation API key.</p>
 
 ## Try it
 
-From a trusted checkout in a Python 3.12 virtual environment, install once. Use a fresh directory for experiments. **The PyPI package named rag-engine is unrelated.**
+From a trusted checkout in a Python 3.12 virtual environment, install once. Use a dedicated environment without the unrelated PyPI distribution. Always install from this checkout with the trailing dot. **The PyPI package named rag-engine is unrelated.**
 
 ```sh
 python -m pip install .
@@ -55,7 +55,7 @@ On 30 labelled file lookups across two pinned Python projects, the expected file
 
 | Mean reciprocal rank at 5 ↑ | Word counts | Lexical | Hybrid |
 | --- | ---: | ---: | ---: |
-| RAG Engine | 0.672 | 0.933 | **0.967** |
+| rag-engine | 0.672 | 0.933 | **0.967** |
 | Click | 0.761 | 0.967 | **0.967** |
 
 [Reproduce the experiment](docs/evaluation.md) · [Lexical results](benchmarks/results.json) · [Hybrid results](benchmarks/hybrid.json)

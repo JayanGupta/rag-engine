@@ -22,7 +22,7 @@ from rag_engine.eval import evaluate_response
 
 
 class RAGPipeline:
-    """The central RAG engine coordinating ingestion, search, and generation."""
+    """The central rag-engine coordinating ingestion, search, and generation."""
 
     def __init__(self, settings=None):
         self.settings = settings or get_settings()

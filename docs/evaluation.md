@@ -2,7 +2,7 @@
 
 Run from the project checkout in a Python 3.12 environment. The two upstream checkouts are read as data. Keep credentials and private code out of them.
 
-    git clone https://github.com/JayanGupta/RAG-Engine.git cases/original
+    git clone https://github.com/JayanGupta/rag-engine.git cases/original
     git -C cases/original checkout d54cb9c91bd3c05e40bb6487435852e3f7b44bd7
     git clone https://github.com/pallets/click.git cases/click
     git -C cases/click checkout 934813e4d421071a1b3db3973c02fe2721359a6e
