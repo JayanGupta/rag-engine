@@ -95,8 +95,8 @@ class BM25SearchIndex:
             self.corpus_tokens.append(tokenize(combined_text))
 
         try:
-            from rank_bm25 import BM25Okapi
-            self.bm25 = BM25Okapi(self.corpus_tokens)
+            from rank_bm25 import BM25L
+            self.bm25 = BM25L(self.corpus_tokens)
         except ImportError:
             # Use pure Python BM25 fallback
             self.bm25 = SimpleBM25(self.corpus_tokens)

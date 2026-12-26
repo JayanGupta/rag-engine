@@ -5,26 +5,16 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "rag-engine"
 version = "1.0.0"
-description = "A clean, modular Retrieval-Augmented Generation (RAG) system built from scratch to demonstrate core RAG principles."
+description = "Local evidence retrieval for coding agents over MCP."
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = [
-  "python-dotenv>=1.0.1",
-  "rank-bm25>=0.2.2",
-  "numpy>=1.24.0",
-  "streamlit>=1.36.0",
-  "langchain>=0.2.12",
-  "langchain-core>=0.2.20",
-  "langchain-community>=0.2.11",
-  "langchain-openai>=0.1.17",
-  "chromadb>=0.5.5",
-  "sentence-transformers>=3.0.1",
-  "tiktoken>=0.7.0",
-  "pypdf>=3.17.0",
-]
-
+dependencies = ["mcp>=1.12,<2", "pathspec>=0.12", "pypdf>=5", "python-dotenv>=1", "rank-bm25>=0.2.2", "tomlkit>=0.13", "tiktoken>=0.7"]
+[project.scripts]
+rag-engine = "rag_engine.cli:main"
 [project.optional-dependencies]
-dev = ["pytest>=8.2.0"]
+semantic = ["fastembed>=0.7,<1"]
+demo = ["streamlit>=1.36", "langchain-openai>=0.1", "sentence-transformers>=3","tiktoken>=0.7"]
+dev = ["pytest>=8", "ruff", "build", "reportlab", "mkdocs>=1.6,<2"]
 
 [tool.setuptools.packages.find]
 where = ["src", "."]

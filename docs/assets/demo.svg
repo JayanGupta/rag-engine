@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 216">
+<rect width="900" height="216" rx="14" fill="#0b1929"/><g font-family="monospace" font-size="18" fill="#e5f1fc"><text x="32" y="42" fill="#65e3c3">$ rag-engine search "reciprocal_rank_fusion" --root src</text>
+<g><animate attributeName="opacity" values="0;1;1;1" dur="6s" repeatCount="indefinite"/><text x="32" y="88">01   workspace/rag_engine/hybrid_search.py</text><text x="85" y="121" fill="#a9bfd6">def reciprocal_rank_fusion(dense_results, bm25_results, ...)</text></g>
+<text x="32" y="175" fill="#65e3c3">MCP  →  expand(ref, offset)  →  more lines from the same chunk<animate attributeName="opacity" values="0;0;1;1" dur="6s" repeatCount="indefinite"/></text></g></svg>

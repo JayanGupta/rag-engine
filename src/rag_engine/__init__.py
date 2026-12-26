@@ -1,4 +1,4 @@
-"""RAG Engine: A clear, educational Retrieval-Augmented Generation system.
+"""rag-engine: A clear, educational Retrieval-Augmented Generation system.
 
 Designed to illustrate how a production-grade RAG pipeline works:
 - Ingestion & Text Extraction (PDF / Text)
